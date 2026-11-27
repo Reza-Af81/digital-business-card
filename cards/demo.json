@@ -39,7 +39,7 @@
     "website": false
   },
   "layout": {
-    "minimal": false,
+    "minimal": true,
     "landscape": true
   }
 }

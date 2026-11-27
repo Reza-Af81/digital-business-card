@@ -1,0 +1,45 @@
+{
+  "slug": "my-card",
+  "pinHash": "12rxpy9",
+  "palette": "blue",
+  "avatar": "",
+  "phone": "+989120000000",
+  "email": "you@example.com",
+  "fa": {
+    "name": "نام و نام خانوادگی",
+    "job": "عنوان شغلی",
+    "location": "شهر، کشور",
+    "bio": "توضیح کوتاه درباره تخصص، خدمات یا مسیر حرفه‌ای شما در این بخش نمایش داده می‌شود."
+  },
+  "en": {
+    "name": "Full Name",
+    "job": "Job Title",
+    "location": "City, Country",
+    "bio": "A brief introduction about your expertise, services, or professional background appears here."
+  },
+  "socials": {
+    "linkedin": "https://linkedin.com/in/username",
+    "github": "https://github.com/username",
+    "instagram": "https://instagram.com/username",
+    "telegram": "https://t.me/username",
+    "whatsapp": "https://wa.me/989120000000",
+    "website": "https://yourwebsite.com"
+  },
+  "visible": {
+    "job": true,
+    "location": false,
+    "bio": true,
+    "phone": false,
+    "email": true,
+    "linkedin": true,
+    "github": true,
+    "instagram": false,
+    "telegram": true,
+    "whatsapp": false,
+    "website": false
+  },
+  "layout": {
+    "minimal": false,
+    "landscape": true
+  }
+}
